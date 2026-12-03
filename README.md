@@ -16,3 +16,7 @@ The code generates a "thumbs up" emoticon, video proof in zip
 ## LAB 6 (12.11.2026)
 The first code generates a buzzer signal when the photoresistor detects a light (also verified with an oscilloscope). <br>
 The second code uses a presence sensor to detect how close something is to it and displays it as a value on the LCD. The video proof for this is in the zip.
+
+## LAB 7 (19.11.2026)
+
+## LAB 8 (26.11.2026)
