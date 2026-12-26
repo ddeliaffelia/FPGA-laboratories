@@ -22,5 +22,8 @@ The second code uses a presence sensor to detect how close something is to it an
 ## LAB 8 (26.11.2026)
 
 
+## LAB 9 (03.12.2026)
+Tested the code found on prof. Gagniuc's Github, on the transmitter's part, in collaboration with another team that had the receiver. Everything worked, proof found in zip file.  
+
 ## LAB 10 (10.12.2026)
 For this laboratory, we tried implementing a passcode system. The video file _video_from_lab_ is our proof of the project
